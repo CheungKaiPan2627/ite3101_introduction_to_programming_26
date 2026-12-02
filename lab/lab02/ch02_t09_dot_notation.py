@@ -1,5 +1,10 @@
-ministry = "The Ministry of Silly Walks"
+class TestOutput(unittest.TestCase):
 
-print(len(ministry))
-print(ministry.upper())
-```[cite: 11]
+    def test(self):
+        result = get_script_output("lab02/ch02_t09_dot_notation.py")
+        self.assertEqual("27\nTHE MINISTRY OF SILLY WALKS\n", result)
+
+
+if __name__ == '__main__':
+    unittest.main()
+```[cite: 12]
