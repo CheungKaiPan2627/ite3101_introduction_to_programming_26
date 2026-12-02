@@ -1,2 +1,5 @@
-greeting_message = "today day is"
-current_date = 29
+import datetime
+
+
+
+todays_date = f"{datetime.datetime.now():%d/%m/%Y}"
