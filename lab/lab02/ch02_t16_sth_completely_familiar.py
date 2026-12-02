@@ -1,4 +1,5 @@
 # Write your code below, starting on line 3!
+
 name = input("What is your name? ")
 quest = input("What is your quest? ")
 color = input("What is your favorite color? ")
