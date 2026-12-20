@@ -22,7 +22,6 @@ prices = {
 }
 
 
-# Write your code below!
 def compute_bill(food: List[str]) -> float:
     total = 0
     for item in food:
@@ -30,3 +29,6 @@ def compute_bill(food: List[str]) -> float:
             total += prices[item]
             stock[item] -= 1
     return total
+
+
+print(compute_bill(shopping_list))

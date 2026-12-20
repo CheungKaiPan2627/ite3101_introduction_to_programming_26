@@ -1,9 +1,9 @@
-bool_one = None
+bool_one = not True
 
-bool_two = None
+bool_two = not False
 
-bool_three = None
+bool_three = not (1 > 2)
 
-bool_four = None
+bool_four = not (3 < 2)
 
-bool_five = None
+bool_five = not (2 == 2)
